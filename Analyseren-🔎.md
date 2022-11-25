@@ -1,15 +1,27 @@
 ## 1. Verzamelen van informatie voor jouw praatplaat 🗣️
 
 * **Wat ging er goed?**
+- **Studie:**
 - Schrijven wiki en read me.
 - Samenwerken met team Vini Mini.
-- Oma verzorgen.
 - Leider rol.
+- **Persoonlijk:**
+- Oma verzorgen.
+
+
 
 * **Wat ging er minder goed?**
-
+- **Studie:**
+- Samenwerken met team 4 eyes.
+- Grid (flexbox).
+- Het begrijpen (user story, css workshops) van dingen (onderwerpen).
+- **Persoonlijk:**
+- Los laten van controle.
 
 * **Wat wil je komende tijd graag leren?**
+
+- **Studie:**
+
 * **Waar wil je aan het eind van semester 1 en 2 zijn?**
 * **Wat zijn mogelijke obstakels (onderwerpen die je lastig lijken, je drukke bijbaan?)**
 * **Waar liggen kansen, waar heb je zin in?**
