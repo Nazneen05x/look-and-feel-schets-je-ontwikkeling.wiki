@@ -21,6 +21,15 @@
 * **Wat wil je komende tijd graag leren?**
 
 - **Studie:**
+- HTML, CSS en JavaScript.
+- Breakdown schetsen maken.
+- Grid (flexbox).
+- Back-end-PHP.
+- **Persoonlijk:**
+- Koran leren lezen.
+- Het gebed (islam).
+
+
 
 * **Waar wil je aan het eind van semester 1 en 2 zijn?**
 * **Wat zijn mogelijke obstakels (onderwerpen die je lastig lijken, je drukke bijbaan?)**
