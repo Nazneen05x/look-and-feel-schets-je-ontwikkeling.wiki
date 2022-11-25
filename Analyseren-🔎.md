@@ -1,3 +1,8 @@
+# ✨ Look and feel - Schets je ontwikkeling ✨
+
+
+
+
 ## 1. Verzamelen van informatie voor jouw praatplaat 🗣️
 
 ![image](https://user-images.githubusercontent.com/112861261/204051647-68bac301-b83f-476f-ab74-975c121eb887.png)
