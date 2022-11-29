@@ -39,10 +39,22 @@
 
 
 * **Waar wil je aan het eind van semester 1 en 2 zijn?**
-* **Wat zijn mogelijke obstakels (onderwerpen die je lastig lijken, je drukke bijbaan?)**
+- **Studie:**
+- Een basis-lay-out, kunnen maken in HTML en CSS.
+- Goeie (schetsen, wireframes en breakdown)kunnen maken.
+* **Wat zijn mogelijke obstakels (valkuilen) (onderwerpen die je lastig lijken, je drukke bijbaan?)**
+- **Persoonlijk:**
+- Uitstelgedrag
+- Perfectionistisch
+- Extreem vermoeidheid
 * **Waar liggen kansen, waar heb je zin in?**
+- Conferentie bijwonen
+- Boeken lezing bijwonen
+- Reizen 
+- Eten
+- Series kijken
 
-
+ 
 
 
 ## 2. Structureren 📨
