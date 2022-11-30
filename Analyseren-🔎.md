@@ -47,16 +47,23 @@
 - Goeie (schetsen, wireframes en breakdown)kunnen maken.
 * **Wat zijn mogelijke obstakels (valkuilen) (onderwerpen die je lastig lijken, je drukke bijbaan?)**
 - **Persoonlijk:**
-- Uitstelgedrag
-- Perfectionistisch
+- Uitstelgedrag.
+- Perfectionistisch.
 - Extreem vermoeidheid
 * **Waar liggen kansen, waar heb je zin in?**
-- Conferentie bijwonen
-- Boeken lezing bijwonen
-- Reizen 
-- Eten
-- Series kijken
+- Conferentie bijwonen.
+- Boeken lezing bijwonen.
+- Reizen.
+- Eten.
+- Series kijken.
 
+* **Doelen:**
+
+- Diploma.
+- Baan (stabiel).
+- Woning.
+- Trouwen (kinderen).
+- Eigen onderneming.
  
 
 
