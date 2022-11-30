@@ -69,3 +69,13 @@
 
 ## 2. Structureren 📨
 ![image](https://user-images.githubusercontent.com/112861261/204763989-2aa1bd43-f656-43dd-867f-36c9fc1b66c6.png)
+
+* **Semester 1:**
+* Grid (flexbox)
+* Samenwerken
+
+* **Semester 2:**
+* Een basis-lay-out, kunnen maken in HTML en CSS.
+
+
+* **Semester 3:**
