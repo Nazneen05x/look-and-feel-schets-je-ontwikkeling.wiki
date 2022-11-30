@@ -1,7 +1,10 @@
 # ✨ Look and feel - Schets je ontwikkeling ✨
 
+<strong>Voor de workshop sketchnoting:</strong> hadden we de opdracht gekregen, om een schets (ontwerp) te maken over je ontwikkeling. Voordat je begon met het maken van het ontwerp (ontwikkeling, schets), moest je eerst informatie verzamelen (persoonlijk en studie).
 
+<strong>Stap 1:</strong> Informatie verzamelen, je moest vragen (persoonlijk en studie) beantwoorden. De geschreven antwoorden van de vragen moest je schrijven op post-it notes.
 
+<strong>Stap 2:</strong>  De geschreven antwoorden, moest je structureren (schematische structuur) binnen in een tijdlijn (semester). 
 
 ## 1. Verzamelen van informatie voor jouw praatplaat 🗣️
 
@@ -58,3 +61,4 @@
 
 
 ## 2. Structureren 📨
+![image](https://user-images.githubusercontent.com/112861261/204763989-2aa1bd43-f656-43dd-867f-36c9fc1b66c6.png)
