@@ -16,3 +16,5 @@ Ik heb een weg gemaakt, op die weg staat boeken en een laptop. De laptop staat v
 
 
 ## 4. Een idee uitwerken (convergeren)🖍️
+
+![image](https://user-images.githubusercontent.com/112861261/206124210-d4e6c10a-3351-44a5-abd2-52594d9bde21.png)
